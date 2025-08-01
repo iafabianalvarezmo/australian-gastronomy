@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colegio San Andrés de Maipú - Australian Food Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              'brand-dark': '#013220', // Dark Green
+              'brand-light': '#F0EAD6', // Creamy Beige
+              'brand-gold': '#FFD700',   // Gold
+              'brand-accent': '#D2B48C', // Tan
+            },
+          },
+        },
+      };
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="text-brand-light font-sans antialiased">
+    
+    <div class="min-h-screen w-full">
+      <div class="container mx-auto px-4 py-8 md:py-12">
+        <header class="mb-12 animate-fade-in-up">
+           <div class="bg-brand-dark/70 backdrop-blur-sm p-6 md:p-8 rounded-xl border border-brand-gold/30 shadow-2xl text-center flex flex-col items-center gap-4">
+            <img 
+              src="images/logo.jpg" 
+              alt="Colegio San Andrés de Maipú Logo" 
+              class="w-20 h-auto md:w-30"
+            />
+            <h1 class="text-2xl md:text-4xl font-bold text-brand-light tracking-wider mt-2">
+              Colegio San Andrés de Maipú
+            </h1>
+            <h2 class="text-xl md:text-2xl font-semibold text-brand-gold">
+              Taller de Inglés 4° Básico A - AUSTRALIAN GASTRONOMY
+            </h2>
+            <p class="mt-4 text-lg text-brand-accent max-w-3xl mx-auto">
+              Explore the iconic and beloved tastes of Australia. Click on any dish to uncover its story in English and Spanish.
+            </p>
+          </div>
+        </header>
+
+        <main>
+          <div id="food-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 xl:gap-10">
+            <div class="food-card-container w-full h-[448px] cursor-pointer group animate-fade-in-up" style="animation-delay: 0ms;" data-food-name="Tim Tams">
+              <div class="food-card-inner">
+                <div class="food-card-front absolute w-full h-full bg-brand-light/5 border border-brand-gold/20 rounded-xl shadow-lg overflow-hidden transition-all duration-300 group-hover:shadow-brand-gold/20 group-hover:border-brand-gold/50 flex flex-col">
+                  <div class="relative h-56"><img src="images/food1.jpg" alt="Tim Tams" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                  </div>
+                  <div class="p-5 flex flex-col flex-grow text-center">
+                    <h3 class="text-2xl font-bold text-white tracking-wide">Tim Tams</h3>
+                    <p class="text-brand-accent mt-2 flex-grow">A malt biscuit filled with chocolate cream and coated in chocolate.</p>
+                  </div>
+                  <div class="text-center text-xs text-brand-gold/50 pb-2">Click to flip</div>
+                </div>
+                <div class="food-card-back absolute w-full h-full bg-slate-800/90 backdrop-blur-md border border-brand-gold/50 rounded-xl shadow-lg flex flex-col justify-center items-center p-6 overflow-y-auto"></div>
+              </div>
+            </div>
+
+            <div class="food-card-container w-full h-[448px] cursor-pointer group animate-fade-in-up" style="animation-delay: 100ms;" data-food-name="Anzac Biscuits">
+              <div class="food-card-inner">
+                <div class="food-card-front absolute w-full h-full bg-brand-light/5 border border-brand-gold/20 rounded-xl shadow-lg overflow-hidden transition-all duration-300 group-hover:shadow-brand-gold/20 group-hover:border-brand-gold/50 flex flex-col">
+                  <div class="relative h-56"><img src="images/food2.jpg" alt="Anzac Biscuits" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                  </div>
+                  <div class="p-5 flex flex-col flex-grow text-center">
+                    <h3 class="text-2xl font-bold text-white tracking-wide">Anzac Biscuits</h3>
+                    <p class="text-brand-accent mt-2 flex-grow">A sweet cookie made with oats, flour, and sugar.</p>
+                  </div>
+                  <div class="text-center text-xs text-brand-gold/50 pb-2">Click to flip</div>
+                </div>
+                <div class="food-card-back absolute w-full h-full bg-slate-800/90 backdrop-blur-md border border-brand-gold/50 rounded-xl shadow-lg flex flex-col justify-center items-center p-6 overflow-y-auto"></div>
+              </div>
+            </div>
+
+            <div class="food-card-container w-full h-[448px] cursor-pointer group animate-fade-in-up" style="animation-delay: 200ms;" data-food-name="Meat Pie">
+              <div class="food-card-inner">
+                <div class="food-card-front absolute w-full h-full bg-brand-light/5 border border-brand-gold/20 rounded-xl shadow-lg overflow-hidden transition-all duration-300 group-hover:shadow-brand-gold/20 group-hover:border-brand-gold/50 flex flex-col">
+                  <div class="relative h-56"><img src="images/food3.jpg" alt="Meat Pie" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                  </div>
+                  <div class="p-5 flex flex-col flex-grow text-center">
+                    <h3 class="text-2xl font-bold text-white tracking-wide">Meat Pie</h3>
+                    <p class="text-brand-accent mt-2 flex-grow">A pie filled with minced meat and sauce, a national icon.</p>
+                  </div>
+                  <div class="text-center text-xs text-brand-gold/50 pb-2">Click to flip</div>
+                </div>
+                <div class="food-card-back absolute w-full h-full bg-slate-800/90 backdrop-blur-md border border-brand-gold/50 rounded-xl shadow-lg flex flex-col justify-center items-center p-6 overflow-y-auto"></div>
+              </div>
+            </div>
+
+            <div class="food-card-container w-full h-[448px] cursor-pointer group animate-fade-in-up" style="animation-delay: 300ms;" data-food-name="Pavlova">
+              <div class="food-card-inner">
+                <div class="food-card-front absolute w-full h-full bg-brand-light/5 border border-brand-gold/20 rounded-xl shadow-lg overflow-hidden transition-all duration-300 group-hover:shadow-brand-gold/20 group-hover:border-brand-gold/50 flex flex-col">
+                  <div class="relative h-56"><img src="images/food4.jpg" alt="Pavlova" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                  </div>
+                  <div class="p-5 flex flex-col flex-grow text-center">
+                    <h3 class="text-2xl font-bold text-white tracking-wide">Pavlova</h3>
+                    <p class="text-brand-accent mt-2 flex-grow">A meringue-based dessert topped with cream and fruit.</p>
+                  </div>
+                  <div class="text-center text-xs text-brand-gold/50 pb-2">Click to flip</div>
+                </div>
+                <div class="food-card-back absolute w-full h-full bg-slate-800/90 backdrop-blur-md border border-brand-gold/50 rounded-xl shadow-lg flex flex-col justify-center items-center p-6 overflow-y-auto"></div>
+              </div>
+            </div>
+
+            <div class="food-card-container w-full h-[448px] cursor-pointer group animate-fade-in-up" style="animation-delay: 400ms;" data-food-name="Fairy Bread">
+              <div class="food-card-inner">
+                <div class="food-card-front absolute w-full h-full bg-brand-light/5 border border-brand-gold/20 rounded-xl shadow-lg overflow-hidden transition-all duration-300 group-hover:shadow-brand-gold/20 group-hover:border-brand-gold/50 flex flex-col">
+                  <div class="relative h-56"><img src="images/food5.jpg">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                  </div>
+                  <div class="p-5 flex flex-col flex-grow text-center">
+                    <h3 class="text-2xl font-bold text-white tracking-wide">Fairy Bread</h3>
+                    <p class="text-brand-accent mt-2 flex-grow">White bread with butter and colourful sprinkles.</p>
+                  </div>
+                  <div class="text-center text-xs text-brand-gold/50 pb-2">Click to flip</div>
+                </div>
+                <div class="food-card-back absolute w-full h-full bg-slate-800/90 backdrop-blur-md border border-brand-gold/50 rounded-xl shadow-lg flex flex-col justify-center items-center p-6 overflow-y-auto"></div>
+              </div>
+            </div>
+
+            <div class="food-card-container w-full h-[448px] cursor-pointer group animate-fade-in-up" style="animation-delay: 500ms;" data-food-name="Australian Flag">
+              <div class="food-card-inner">
+                <div class="food-card-front absolute w-full h-full bg-brand-light/5 border border-brand-gold/20 rounded-xl shadow-lg overflow-hidden transition-all duration-300 group-hover:shadow-brand-gold/20 group-hover:border-brand-gold/50 flex flex-col">
+                  <div class="relative h-56"><img src="images/flag.jpg" alt="Australian Flag" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                  </div>
+                  <div class="p-5 flex flex-col flex-grow text-center">
+                    <h3 class="text-2xl font-bold text-white tracking-wide">Autralian Flag</h3>
+                    <p class="text-brand-accent mt-2 flex-grow">This is the flag of Australia. It is red, blue and white with the Union Jack and 5 stars. It is not official, but English is the de facto national language in Australia.</p>
+                  </div>
+                  <div class="text-center text-xs text-brand-gold/50 pb-2">Click to flip</div>
+                </div>
+                <div class="food-card-back absolute w-full h-full bg-slate-800/90 backdrop-blur-md border border-brand-gold/50 rounded-xl shadow-lg flex flex-col justify-center items-center p-6 overflow-y-auto"></div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t border-brand-gold/20">
+          <h3 class="text-xl font-semibold text-brand-light mb-4">Presented By GROUP 6 - Members</h3>
+          <div id="team-members" class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2">
+            </div>
+        </footer>
+      </div>
+    </div>
+    <script src="script.js" defer></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
